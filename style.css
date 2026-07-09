@@ -1,0 +1,78 @@
+body {
+    margin: 0;
+    font-family: Arial, "Noto Sans TC", sans-serif;
+    background-color: #f6f0e8;
+    color: #2f2a25;
+}
+
+.app {
+    width: 100%;
+    min-height: 100vh;
+    
+}
+
+.person {
+    width: 40px;
+    height: 60px;
+    position: absolute;
+}
+.person-shadow {
+    width: 34px;
+    height: 10px;
+    background-color: rgba(80, 80, 80, 0.25);
+    border-radius: 50%;
+    position: absolute;
+    left: 3px;
+    bottom: 0;
+}
+
+.person-head {
+    width: 26px;
+    height: 26px;
+    background-color: #E6C29F;
+    border-radius: 50%;
+    position: absolute;
+    left: 7px;
+    top: 0;
+}
+
+.person-body {
+    width: 24px;
+    height: 28px;
+    background-color: #4F83CC;
+    border-radius: 10px 10px 8px 8px;
+    position: absolute;
+    left: 8px;
+    top: 26px;
+}
+
+.people-area {
+    position: relative;
+    height: 500px;
+}
+.story-bubble {
+    position: absolute;
+    left: 50%;
+    bottom: 68px;
+    transform: translateX(-50%);
+
+    width: 160px;
+    padding: 10px 12px;
+
+    background-color: white;
+    color: #2f2a25;
+
+    border-radius: 14px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+
+    font-size: 14px;
+    line-height: 1.5;
+    text-align: center;
+
+    opacity: 0;
+    pointer-events: none;
+}
+
+.story-bubble.show {
+    opacity: 1;
+}
